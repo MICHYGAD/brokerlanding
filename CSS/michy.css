@@ -1,0 +1,331 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: white;
+}
+
+.container-bg-image {
+    background:url(..//Images/image.png);
+    background-size:cover;
+    background-repeat:no-repeat;
+    width: 100%;
+    height: 500px;
+    padding: 10px;
+}
+
+.shadow-blue {
+  box-shadow: 0 4px 12px rgba(0, 0, 255, 0.5);
+}
+
+.shadow-blue:hover {
+  background-color: black;
+  color: white;
+  transition: ease-in-out 1s;
+}
+
+.shadow-btn {
+  background: blue;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0px 8px 20px rgba(0, 102, 255, 0.4);
+  transition: transform 0.2s ease , box-shadow 0.2s ease;
+}
+
+.shadow-btn:hover {
+  background-color: black;
+  color: white;
+  transition: ease-in-out 1s;
+}
+
+.container-flex {
+  justify-content:first baseline;
+}
+
+
+
+/* Hover Background Image */
+.hover-bg-image {
+  position: relative;  /* Enables ::before positioning */
+  overflow: hidden;  /* Clips image to card bounds */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;  /* Smooth hover motion */
+}
+
+.hover-bg-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(..//Images/young-woman-holding-mobile-phone-in-office-PE9ARDR-1024x853.jpg);  /* Replace with your image path (e.g., texture/pattern for SEO) */
+   background-size: cover;
+  background-position: center;
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Behind card-body content */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image:hover::before {
+  opacity: 1;
+}
+
+.hover-bg-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(0px) saturate(200%);
+  -webkit-backdrop-filter: blur(0px) saturate(200%);
+  background-color: rgba(57, 7, 237, 0.55);
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Above image, below text */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image:hover::after {
+  opacity: 1;  /* Both image + color fade in together */
+}
+
+
+/* Keep text/icon/button crisp (no opacity change) */
+.hover-bg-image .card-body {
+  position: relative;
+  z-index: 1;  /* Ensures content stays on top */
+  transition: none;  /* Prevents accidental fades */
+}
+
+/* 2nd div for hover */
+
+.hover-bg-image2 {
+  position: relative;  /* Enables ::before positioning */
+  overflow: hidden;  /* Clips image to card bounds */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;  /* Smooth hover motion */
+}
+
+.hover-bg-image2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(..//Images/WhatsApp\ Image\ 2025-10-04\ at\ 09.49.35_310319ad.jpg);  /* Replace with your image path (e.g., texture/pattern for SEO) */
+   background-size: cover;
+  background-position: center;
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Behind card-body content */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image2:hover::before {
+  opacity: 1;
+}
+
+.hover-bg-image2::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(0px) saturate(200%);
+  -webkit-backdrop-filter: blur(0px) saturate(200%);
+  background-color: rgba(57, 7, 237, 0.55);
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Above image, below text */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image2:hover::after {
+  opacity: 1;  /* Both image + color fade in together */
+}
+
+
+/* Keep text/icon/button crisp (no opacity change) */
+.hover-bg-image2 .card-body {
+  position: relative;
+  z-index: 1;  /* Ensures content stays on top */
+  transition: none;  /* Prevents accidental fades */
+}
+
+/* 3rd hover div */
+
+.hover-bg-image3 {
+  position: relative;  /* Enables ::before positioning */
+  overflow: hidden;  /* Clips image to card bounds */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;  /* Smooth hover motion */
+}
+
+.hover-bg-image3::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(..//Images/WhatsApp\ Image\ 2025-10-04\ at\ 09.49.36_4c829440.jpg);  /* Replace with your image path (e.g., texture/pattern for SEO) */
+   background-size: cover;
+  background-position: center;
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Behind card-body content */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image3:hover::before {
+  opacity: 1;
+}
+
+.hover-bg-image3::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(0px) saturate(200%);
+  -webkit-backdrop-filter: blur(0px) saturate(200%);
+  background-color: rgba(57, 7, 237, 0.55);
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Above image, below text */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image3:hover::after {
+  opacity: 1;  /* Both image + color fade in together */
+}
+
+
+/* Keep text/icon/button crisp (no opacity change) */
+.hover-bg-image3 .card-body {
+  position: relative;
+  z-index: 1;  /* Ensures content stays on top */
+  transition: none;  /* Prevents accidental fades */
+}
+
+/* 4TH Hover div */
+
+.hover-bg-image4 {
+  position: relative;  /* Enables ::before positioning */
+  overflow: hidden;  /* Clips image to card bounds */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;  /* Smooth hover motion */
+}
+
+.hover-bg-image4::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(..//Images/WhatsApp\ Image\ 2025-10-04\ at\ 09.49.36_90e3acf4.jpg);  /* Replace with your image path (e.g., texture/pattern for SEO) */
+   background-size: cover;
+  background-position: center;
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Behind card-body content */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image4:hover::before {
+  opacity: 1;
+}
+
+.hover-bg-image4::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(0px) saturate(200%);
+  -webkit-backdrop-filter: blur(0px) saturate(200%);
+  background-color: rgba(57, 7, 237, 0.55);
+  opacity: 0;  /* Hidden by default */
+  z-index: 1;  /* Above image, below text */
+  transition: opacity 0.4s ease;
+}
+
+.hover-bg-image4:hover::after {
+  opacity: 1;  /* Both image + color fade in together */
+}
+
+
+/* Keep text/icon/button crisp (no opacity change) */
+.hover-bg-image4 .card-body {
+  position: relative;
+  z-index: 1;  /* Ensures content stays on top */
+  transition: none;  /* Prevents accidental fades */
+}
+
+/* end of hover */
+
+
+
+.hr-rule {
+  box-shadow: 0 4px 16px rgba(6, 6, 186, 0.5);
+  width: 10%;
+}
+
+/* Image Hover section */
+.image-hover-container {
+  overflow: hidden;  /* Clips the overlay to the container bounds */
+}
+
+.image-hover-container img {
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.image-hover-container:hover img {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);  /* Semi-transparent black overlay */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);  /* Starts slightly below */
+  transition: opacity 0.3s ease, transform 0.3s ease;  /* Smooth animation */
+  text-align: center;
+  padding: 1rem;
+}
+
+.image-hover-container:hover .image-overlay {
+  opacity: 1;
+  transform: translateY(0);  /* Slides up into view */
+}
+
+/* Optional: Style the text for more pop */
+.image-overlay h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);  /* Better readability */
+}
+
+.image-overlay p {
+  font-size: 1.2rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* End of Image hover */
+
+
